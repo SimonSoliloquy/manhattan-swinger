@@ -1,5 +1,7 @@
 # Manhattan Swinger
 
+**Moved (2026-11-29):** Manhattan Swinger is now the NYC map of City Swinger, with all five boroughs, in `SimonSoliloquy/city-swinger` (folder `nyc/`), at https://simonsoliloquy.com/city-swinger/nyc/. This repo now only forwards the old address there; the game below is kept as history.
+
 Swing anywhere in Manhattan: all 45,036 buildings on the island at their real heights, from NYC Open
 Data, with the sun setting over the Hudson. Free roam from wherever you tap on the map, or timed races
 between landmarks. One thumb: hold to swing (the rope goes to the side you tilt the phone), let go to
